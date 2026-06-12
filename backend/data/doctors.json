@@ -1,0 +1,402 @@
+[
+  {
+    "name": "Dr. Rajesh Kumar",
+    "email": "rajesh.kumar@hospital.com",
+    "specialization": "Cardiologist",
+    "experience": 15,
+    "phone": "9876543210",
+    "symptoms": ["chest pain", "shortness of breath", "heart palpitations", "high blood pressure", "dizziness", "fatigue"]
+  },
+  {
+    "name": "Dr. Priya Sharma",
+    "email": "priya.sharma@hospital.com",
+    "specialization": "Dermatologist",
+    "experience": 10,
+    "phone": "9876543211",
+    "symptoms": ["skin rash", "acne", "itching", "eczema", "psoriasis", "hair loss", "dry skin"]
+  },
+  {
+    "name": "Dr. Amit Patel",
+    "email": "amit.patel@hospital.com",
+    "specialization": "Neurologist",
+    "experience": 12,
+    "phone": "9876543212",
+    "symptoms": ["headache", "migraine", "dizziness", "seizures", "memory loss", "numbness", "tremors"]
+  },
+  {
+    "name": "Dr. Sara Reddy",
+    "email": "sara.reddy@hospital.com",
+    "specialization": "Orthopedic",
+    "experience": 8,
+    "phone": "9876543213",
+    "symptoms": ["joint pain", "back pain", "fracture", "muscle pain", "knee pain", "neck pain", "sports injury"]
+  },
+  {
+    "name": "Dr. Ravi Verma",
+    "email": "ravi.verma@hospital.com",
+    "specialization": "Gastroenterologist",
+    "experience": 11,
+    "phone": "9876543214",
+    "symptoms": ["stomach pain", "vomiting", "nausea", "diarrhea", "constipation", "bloating", "acidity"]
+  },
+  {
+    "name": "Dr. Meena Iyer",
+    "email": "meena.iyer@hospital.com",
+    "specialization": "Gynecologist",
+    "experience": 14,
+    "phone": "9876543215",
+    "symptoms": ["irregular periods", "pelvic pain", "pregnancy", "hormonal issues", "menopause", "fertility issues"]
+  },
+  {
+    "name": "Dr. Suresh Nair",
+    "email": "suresh.nair@hospital.com",
+    "specialization": "Ophthalmologist",
+    "experience": 9,
+    "phone": "9876543216",
+    "symptoms": ["eye pain", "blurred vision", "red eyes", "watery eyes", "eye infection", "cataracts", "glaucoma"]
+  },
+  {
+    "name": "Dr. Anitha Krishnan",
+    "email": "anitha.krishnan@hospital.com",
+    "specialization": "ENT Specialist",
+    "experience": 7,
+    "phone": "9876543217",
+    "symptoms": ["ear pain", "hearing loss", "sore throat", "nasal congestion", "sinusitis", "tonsillitis", "vertigo"]
+  },
+  {
+    "name": "Dr. Vikram Singh",
+    "email": "vikram.singh@hospital.com",
+    "specialization": "Pulmonologist",
+    "experience": 13,
+    "phone": "9876543218",
+    "symptoms": ["cough", "breathing difficulty", "asthma", "wheezing", "chest tightness", "pneumonia", "bronchitis"]
+  },
+  {
+    "name": "Dr. Deepa Menon",
+    "email": "deepa.menon@hospital.com",
+    "specialization": "Endocrinologist",
+    "experience": 10,
+    "phone": "9876543219",
+    "symptoms": ["diabetes", "thyroid", "weight gain", "weight loss", "hormonal imbalance", "fatigue", "excessive thirst"]
+  },
+  {
+    "name": "Dr. Kiran Rao",
+    "email": "kiran.rao@hospital.com",
+    "specialization": "Psychiatrist",
+    "experience": 11,
+    "phone": "9876543220",
+    "symptoms": ["depression", "anxiety", "stress", "insomnia", "mood swings", "panic attacks", "mental health"]
+  },
+  {
+    "name": "Dr. Pooja Gupta",
+    "email": "pooja.gupta@hospital.com",
+    "specialization": "Pediatrician",
+    "experience": 9,
+    "phone": "9876543221",
+    "symptoms": ["fever", "cold", "cough", "child growth", "vaccination", "child nutrition", "ear infection"]
+  },
+  {
+    "name": "Dr. Arun Pillai",
+    "email": "arun.pillai@hospital.com",
+    "specialization": "Urologist",
+    "experience": 12,
+    "phone": "9876543222",
+    "symptoms": ["urinary infection", "kidney stones", "frequent urination", "blood in urine", "prostate issues"]
+  },
+  {
+    "name": "Dr. Sneha Joshi",
+    "email": "sneha.joshi@hospital.com",
+    "specialization": "Dentist",
+    "experience": 6,
+    "phone": "9876543223",
+    "symptoms": ["tooth pain", "gum bleeding", "cavity", "bad breath", "tooth sensitivity", "jaw pain"]
+  },
+  {
+    "name": "Dr. Manoj Tiwari",
+    "email": "manoj.tiwari@hospital.com",
+    "specialization": "General Physician",
+    "experience": 15,
+    "phone": "9876543224",
+    "symptoms": ["fever", "cold", "flu", "body pain", "weakness", "fatigue", "headache", "vomiting"]
+  },
+  {
+    "name": "Dr. Kavitha Subramanian",
+    "email": "kavitha.subramanian@hospital.com",
+    "specialization": "Rheumatologist",
+    "experience": 13,
+    "phone": "9876543225",
+    "symptoms": ["joint swelling", "arthritis", "lupus", "gout", "muscle stiffness", "autoimmune disease"]
+  },
+  {
+    "name": "Dr. Sanjay Mehta",
+    "email": "sanjay.mehta@hospital.com",
+    "specialization": "Oncologist",
+    "experience": 18,
+    "phone": "9876543226",
+    "symptoms": ["cancer", "tumor", "unexplained weight loss", "fatigue", "lumps", "night sweats"]
+  },
+  {
+    "name": "Dr. Lakshmi Prasad",
+    "email": "lakshmi.prasad@hospital.com",
+    "specialization": "Nephrologist",
+    "experience": 14,
+    "phone": "9876543227",
+    "symptoms": ["kidney pain", "swollen ankles", "frequent urination", "blood in urine", "high creatinine", "kidney failure"]
+  },
+  {
+    "name": "Dr. Rahul Saxena",
+    "email": "rahul.saxena@hospital.com",
+    "specialization": "Hepatologist",
+    "experience": 11,
+    "phone": "9876543228",
+    "symptoms": ["jaundice", "liver pain", "fatty liver", "hepatitis", "abdominal swelling", "dark urine"]
+  },
+  {
+    "name": "Dr. Nisha Kapoor",
+    "email": "nisha.kapoor@hospital.com",
+    "specialization": "Allergist",
+    "experience": 8,
+    "phone": "9876543229",
+    "symptoms": ["allergies", "sneezing", "skin allergy", "food allergy", "dust allergy", "hives", "anaphylaxis"]
+  },
+  {
+    "name": "Dr. Arjun Malhotra",
+    "email": "arjun.malhotra@hospital.com",
+    "specialization": "Cardiologist",
+    "experience": 16,
+    "phone": "9876543230",
+    "symptoms": ["heart attack", "chest pain", "irregular heartbeat", "heart failure", "angina", "high cholesterol"]
+  },
+  {
+    "name": "Dr. Sunita Banerjee",
+    "email": "sunita.banerjee@hospital.com",
+    "specialization": "Gynecologist",
+    "experience": 12,
+    "phone": "9876543231",
+    "symptoms": ["pregnancy complications", "ovarian cysts", "endometriosis", "PCOS", "uterine fibroids", "vaginal infection"]
+  },
+  {
+    "name": "Dr. Prakash Nambiar",
+    "email": "prakash.nambiar@hospital.com",
+    "specialization": "Neurosurgeon",
+    "experience": 20,
+    "phone": "9876543232",
+    "symptoms": ["brain tumor", "spinal cord injury", "stroke", "brain hemorrhage", "nerve damage", "paralysis"]
+  },
+  {
+    "name": "Dr. Divya Chatterjee",
+    "email": "divya.chatterjee@hospital.com",
+    "specialization": "Endocrinologist",
+    "experience": 9,
+    "phone": "9876543233",
+    "symptoms": ["type 2 diabetes", "hypothyroidism", "hyperthyroidism", "adrenal disorders", "growth disorders", "obesity"]
+  },
+  {
+    "name": "Dr. Sunil Mathur",
+    "email": "sunil.mathur@hospital.com",
+    "specialization": "Orthopedic",
+    "experience": 17,
+    "phone": "9876543234",
+    "symptoms": ["bone fracture", "osteoporosis", "scoliosis", "hip replacement", "knee replacement", "ligament tear"]
+  },
+  {
+    "name": "Dr. Rekha Pillai",
+    "email": "rekha.pillai@hospital.com",
+    "specialization": "Pediatrician",
+    "experience": 11,
+    "phone": "9876543235",
+    "symptoms": ["child fever", "child vomiting", "growth delay", "child asthma", "newborn care", "child allergies"]
+  },
+  {
+    "name": "Dr. Ajay Desai",
+    "email": "ajay.desai@hospital.com",
+    "specialization": "Pulmonologist",
+    "experience": 14,
+    "phone": "9876543236",
+    "symptoms": ["COPD", "lung infection", "tuberculosis", "sleep apnea", "respiratory failure", "pleural effusion"]
+  },
+  {
+    "name": "Dr. Manjula Srinivasan",
+    "email": "manjula.srinivasan@hospital.com",
+    "specialization": "Psychiatrist",
+    "experience": 13,
+    "phone": "9876543237",
+    "symptoms": ["bipolar disorder", "schizophrenia", "OCD", "PTSD", "eating disorders", "addiction", "phobia"]
+  },
+  {
+    "name": "Dr. Venkat Raman",
+    "email": "venkat.raman@hospital.com",
+    "specialization": "Gastroenterologist",
+    "experience": 15,
+    "phone": "9876543238",
+    "symptoms": ["irritable bowel syndrome", "ulcerative colitis", "Crohn's disease", "stomach ulcer", "GERD", "liver cirrhosis"]
+  },
+  {
+    "name": "Dr. Harini Balasubramanian",
+    "email": "harini.balasubramanian@hospital.com",
+    "specialization": "Dermatologist",
+    "experience": 8,
+    "phone": "9876543239",
+    "symptoms": ["vitiligo", "fungal infection", "warts", "skin cancer", "rosacea", "dermatitis", "skin pigmentation"]
+  },
+  {
+    "name": "Dr. Mohan Lal",
+    "email": "mohan.lal@hospital.com",
+    "specialization": "General Physician",
+    "experience": 20,
+    "phone": "9876543240",
+    "symptoms": ["general checkup", "blood pressure", "sugar levels", "routine tests", "vaccination", "health screening"]
+  },
+  {
+    "name": "Dr. Padma Venkatesh",
+    "email": "padma.venkatesh@hospital.com",
+    "specialization": "Ophthalmologist",
+    "experience": 11,
+    "phone": "9876543241",
+    "symptoms": ["cataract", "glaucoma", "retinal detachment", "diabetic retinopathy", "dry eyes", "color blindness"]
+  },
+  {
+    "name": "Dr. Gopal Krishna",
+    "email": "gopal.krishna@hospital.com",
+    "specialization": "ENT Specialist",
+    "experience": 10,
+    "phone": "9876543242",
+    "symptoms": ["chronic sinusitis", "nasal polyps", "deviated septum", "sleep apnea", "snoring", "throat cancer"]
+  },
+  {
+    "name": "Dr. Swathi Reddy",
+    "email": "swathi.reddy@hospital.com",
+    "specialization": "Neurologist",
+    "experience": 9,
+    "phone": "9876543243",
+    "symptoms": ["Parkinson's disease", "Alzheimer's", "multiple sclerosis", "epilepsy", "neuropathy", "brain fog"]
+  },
+  {
+    "name": "Dr. Ramesh Babu",
+    "email": "ramesh.babu@hospital.com",
+    "specialization": "Urologist",
+    "experience": 14,
+    "phone": "9876543244",
+    "symptoms": ["bladder infection", "erectile dysfunction", "male infertility", "testicular pain", "urinary incontinence"]
+  },
+  {
+    "name": "Dr. Chitra Anand",
+    "email": "chitra.anand@hospital.com",
+    "specialization": "Dentist",
+    "experience": 8,
+    "phone": "9876543245",
+    "symptoms": ["root canal", "teeth whitening", "dental implants", "braces", "wisdom tooth", "gum disease"]
+  },
+  {
+    "name": "Dr. Naveen Kumar",
+    "email": "naveen.kumar@hospital.com",
+    "specialization": "Cardiologist",
+    "experience": 12,
+    "phone": "9876543246",
+    "symptoms": ["coronary artery disease", "heart valve disease", "congenital heart disease", "cardiac arrest", "pericarditis"]
+  },
+  {
+    "name": "Dr. Usha Rani",
+    "email": "usha.rani@hospital.com",
+    "specialization": "Rheumatologist",
+    "experience": 10,
+    "phone": "9876543247",
+    "symptoms": ["rheumatoid arthritis", "ankylosing spondylitis", "fibromyalgia", "vasculitis", "Sjogren's syndrome"]
+  },
+  {
+    "name": "Dr. Bhaskar Rao",
+    "email": "bhaskar.rao@hospital.com",
+    "specialization": "Oncologist",
+    "experience": 16,
+    "phone": "9876543248",
+    "symptoms": ["breast cancer", "lung cancer", "colon cancer", "leukemia", "lymphoma", "chemotherapy side effects"]
+  },
+  {
+    "name": "Dr. Indira Nair",
+    "email": "indira.nair@hospital.com",
+    "specialization": "Nephrologist",
+    "experience": 13,
+    "phone": "9876543249",
+    "symptoms": ["chronic kidney disease", "dialysis", "nephrotic syndrome", "polycystic kidney", "kidney transplant"]
+  },
+  {
+    "name": "Dr. Subramaniam Iyer",
+    "email": "subramaniam.iyer@hospital.com",
+    "specialization": "Hepatologist",
+    "experience": 15,
+    "phone": "9876543250",
+    "symptoms": ["liver transplant", "alcoholic liver disease", "liver cancer", "bile duct disorders", "portal hypertension"]
+  },
+  {
+    "name": "Dr. Ananya Mishra",
+    "email": "ananya.mishra@hospital.com",
+    "specialization": "Allergist",
+    "experience": 7,
+    "phone": "9876543251",
+    "symptoms": ["asthma allergy", "latex allergy", "drug allergy", "insect sting allergy", "eye allergy", "contact dermatitis"]
+  },
+  {
+    "name": "Dr. Praveen Sharma",
+    "email": "praveen.sharma@hospital.com",
+    "specialization": "Neurosurgeon",
+    "experience": 18,
+    "phone": "9876543252",
+    "symptoms": ["disc herniation", "carpal tunnel syndrome", "trigeminal neuralgia", "hydrocephalus", "brain abscess"]
+  },
+  {
+    "name": "Dr. Geetha Krishnamurthy",
+    "email": "geetha.krishnamurthy@hospital.com",
+    "specialization": "Pediatrician",
+    "experience": 14,
+    "phone": "9876543253",
+    "symptoms": ["ADHD", "autism", "childhood obesity", "bed wetting", "child diabetes", "developmental delay"]
+  },
+  {
+    "name": "Dr. Santosh Kulkarni",
+    "email": "santosh.kulkarni@hospital.com",
+    "specialization": "General Physician",
+    "experience": 12,
+    "phone": "9876543254",
+    "symptoms": ["typhoid", "malaria", "dengue", "viral infection", "bacterial infection", "food poisoning"]
+  },
+  {
+    "name": "Dr. Mythili Subramanian",
+    "email": "mythili.subramanian@hospital.com",
+    "specialization": "Gynecologist",
+    "experience": 16,
+    "phone": "9876543255",
+    "symptoms": ["menstrual disorders", "cervical cancer", "breast examination", "prenatal care", "postpartum care"]
+  },
+  {
+    "name": "Dr. Dinesh Prabhu",
+    "email": "dinesh.prabhu@hospital.com",
+    "specialization": "Orthopedic",
+    "experience": 10,
+    "phone": "9876543256",
+    "symptoms": ["shoulder pain", "elbow pain", "wrist pain", "ankle sprain", "tendonitis", "carpal tunnel"]
+  },
+  {
+    "name": "Dr. Vasantha Kumari",
+    "email": "vasantha.kumari@hospital.com",
+    "specialization": "Dermatologist",
+    "experience": 12,
+    "phone": "9876543257",
+    "symptoms": ["alopecia", "nail disorders", "skin tags", "keloids", "stretch marks", "sunburn", "cold sores"]
+  },
+  {
+    "name": "Dr. Ashok Menon",
+    "email": "ashok.menon@hospital.com",
+    "specialization": "Pulmonologist",
+    "experience": 11,
+    "phone": "9876543258",
+    "symptoms": ["interstitial lung disease", "pulmonary fibrosis", "sarcoidosis", "pulmonary hypertension", "lung nodules"]
+  },
+  {
+    "name": "Dr. Renuka Devi",
+    "email": "renuka.devi@hospital.com",
+    "specialization": "Psychiatrist",
+    "experience": 9,
+    "phone": "9876543259",
+    "symptoms": ["social anxiety", "childhood trauma", "grief counseling", "anger management", "sleep disorders", "dementia"]
+  }
+]
